@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Segurança e Monitoramento Virtual</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: Arial, sans-serif; background-color:#f0f4f8; color:#333; line-height:1.6; }
+    
+    /* Header */
+    header { position:relative; text-align:center; color:white; }
+    header img { width:100%; height:350px; object-fit:cover; filter:brightness(50%); }
+    header h1 { position:absolute; top:50px; left:50%; transform:translateX(-50%); font-size:2.5em; margin:0; animation:fadeInDown 1s ease; }
+    header p { position:absolute; top:130px; left:50%; transform:translateX(-50%); font-size:1.2em; animation:fadeInUp 1.2s ease; }
+
+    /* Main */
+    main { max-width:1000px; margin:auto; padding:20px; }
+    section { background-color:white; margin:20px 0; padding:25px; border-radius:15px; box-shadow:0 8px 15px rgba(0,0,0,0.1); opacity:0; transform:translateY(50px); transition:all 0.8s ease; }
+    section.visible { opacity:1; transform:translateY(0); }
+    section h2 { color:#1E90FF; margin-bottom:10px; }
+    section img { max-width:100%; border-radius:10px; margin-top:15px; }
+    ul { margin-left:20px; margin-top:10px; }
+    a.btn, button.btn { display:inline-block; margin-top:15px; padding:10px 20px; background-color:#1E90FF; color:white; text-decoration:none; border:none; border-radius:8px; cursor:pointer; transition: background-color 0.3s ease, transform 0.3s ease; }
+    a.btn:hover, button.btn:hover { background-color:#3399FF; transform:translateY(-2px); }
+
+    .depoimento { background-color:#e6f2ff; padding:15px; margin:15px 0; border-radius:10px; font-style:italic; border-left:5px solid #1E90FF; opacity:0; transform:translateX(-50px); transition:all 0.8s ease; }
+    .depoimento.visible { opacity:1; transform:translateX(0); }
+
+    #mensagemExtra { display:none; background-color:#d9f2ff; color:#1E90FF; padding:15px; margin-top:10px; border-radius:8px; border-left:5px solid #1E90FF; }
+
+    footer { text-align:center; padding:25px; background-color:#cce6ff; margin-top:40px; border-top:2px solid #1E90FF; }
+
+    /* Animações */
+    @keyframes fadeInDown { 0% {opacity:0; transform:translateY(-50px);} 100% {opacity:1; transform:translateY(0);} }
+    @keyframes fadeInUp { 0% {opacity:0; transform:translateY(50px);} 100% {opacity:1; transform:translateY(0);} }
+
+    /* Responsividade */
+    @media(max-width:700px){ section{padding:20px;} header h1{font-size:2em;} header p{font-size:1em;} }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://images.unsplash.com/photo-1581091012184-7a0b57eb9a59?auto=format&fit=crop&w=1200&q=80" alt="Segurança Virtual">
+    <h1>Segurança é proteção e prevenção</h1>
+    <p>Informações e dicas sobre monitoramento e portaria virtual</p>
+</header>
+
+<main>
+    <section class="fade-section">
+        <h2>O que é monitoramento virtual?</h2>
+        <p>O monitoramento virtual utiliza câmeras, sensores e softwares para garantir a segurança de residências, empresas e áreas públicas. Ele permite acompanhamento em tempo real e prevenção de incidentes.</p>
+        <img src="https://images.unsplash.com/photo-1581091012184-7a0b57eb9a59?auto=format&fit=crop&w=800&q=80" alt="Monitoramento virtual">
+    </section>
+
+    <section class="fade-section">
+        <h2>Dicas e boas práticas</h2>
+        <ul>
+            <li>Mantenha sistemas de segurança sempre atualizados.</li>
+            <li>Crie senhas fortes e altere periodicamente.</li>
+            <li>Treine funcionários para procedimentos de segurança.</li>
+            <li>Monitore acessos e registros regularmente.</li>
+        </ul>
+        <button class="btn" onclick="mostrarMensagem()">Clique para dica extra</button>
+        <div id="mensagemExtra">Lembre-se: a prevenção constante é a chave para proteger pessoas e patrimônio.</div>
+    </section>
+
+    <section class="fade-section">
+        <h2>Tecnologias de segurança</h2>
+        <ul>
+            <li>Câmeras IP e câmeras inteligentes.</li>
+            <li>Portaria remota com controle de acesso digital.</li>
+            <li>Sistemas de alarme e detecção de intrusão.</li>
+            <li>Softwares de monitoramento em nuvem.</li>
+        </ul>
+        <img src="https://images.unsplash.com/photo-1581090700227-ec35a7a1a7d2?auto=format&fit=crop&w=800&q=80" alt="Tecnologia de segurança">
+    </section>
+
+    <section class="fade-section">
+        <h2>Depoimentos de sucesso</h2>
+        <div class="depoimento">“Após implementar portaria virtual, nossa empresa reduziu incidentes e melhorou a segurança de todos.” – Empresa X</div>
+        <div class="depoimento">“O monitoramento remoto trouxe mais confiança para meus funcionários e clientes.” – Maria S.</div>
+        <div class="depoimento">“Investir em tecnologias de segurança nos ajudou a prevenir problemas antes que acontecessem.” – João R.</div>
+    </section>
+
+    <section class="fade-section">
+        <h2>Links e recursos</h2>
+        <p>Conheça ferramentas e sites úteis sobre monitoramento e segurança virtual:</p>
+        <ul>
+            <li><a href="https://www.vivint.com/" target="_blank" class="btn">Vivint Smart Home</a></li>
+            <li><a href="https://www.ring.com/" target="_blank" class="btn">Ring Security</a></li>
+            <li><a href="https://www.nest.com/" target="_blank" class="btn">Google Nest</a></li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>Segurança Virtual e Monitoramento – Informação, prevenção e proteção.</p>
+</footer>
+
+<script>
+function mostrarMensagem() {
+    const msg = document.getElementById('mensagemExtra');
+    msg.style.display = msg.style.display === 'none' ? 'block' : 'none';
+}
+
+// Animação ao rolar
+const sections = document.querySelectorAll('.fade-section');
+const depoimentos = document.querySelectorAll('.depoimento');
+
+function checkVisibility() {
+    const triggerBottom = window.innerHeight / 5 * 4;
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if(sectionTop < triggerBottom) { section.classList.add('visible'); }
+    });
+    depoimentos.forEach(depo => {
+        const depoTop = depo.getBoundingClientRect().top;
+        if(depoTop < triggerBottom) { depo.classList.add('visible'); }
+    });
+}
+
+window.addEventListener('scroll', checkVisibility);
+window.addEventListener('load', checkVisibility);
+</script>
+
+</body>
+</html>
